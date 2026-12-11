@@ -1,22 +1,22 @@
-# ⚡ Poké-Battle Stats Lab
+# Poké-Battle Stats Lab
 
 > Interactive web app to compare two Pokémon stats in real-time. Search by name or ID, visualize HP/Attack/Defense with animated bars, evolution chain and first 4 moves. Data from PokéAPI via XMLHttpRequest. Pure HTML, CSS and JavaScript, no dependencies.
 
 ---
 
-## 📸 Features
+## Features
 
-- 🔍 **Search by name or ID** — type any Pokémon name or National Pokédex number to load it instantly
-- ⚔️ **Side-by-side comparison** — load two Pokémon at once and compare their base stats
-- 📊 **Animated stat bars** — HP, Attack and Defense displayed with color-coded bars; the winner's bar lights up in green
-- 🌿 **Habitat info** — fetched from the Species endpoint and displayed under each Pokémon
-- 🔗 **Evolution chain** — full chain rendered with sprites and arrows in the right-hand panel
-- 🥊 **First 4 moves** — displayed in a compact two-column grid for each Pokémon
-- 🎮 **Retro Pokédex UI** — pixel font, Game Boy–style green screens, and a classic red frame
+- **Search by name or ID** — type any Pokémon name or National Pokédex number to load it instantly
+- **Side-by-side comparison** — load two Pokémon at once and compare their base stats
+- **Animated stat bars** — HP, Attack and Defense displayed with color-coded bars; the winner's bar lights up in green
+- **Habitat info** — fetched from the Species endpoint and displayed under each Pokémon
+- **Evolution chain** — full chain rendered with sprites and arrows in the right-hand panel
+- **First 4 moves** — displayed in a compact two-column grid for each Pokémon
+- **Retro Pokédex UI** — pixel font, Game Boy–style green screens, and a classic red frame
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -31,7 +31,7 @@ No frameworks, no libraries, no build tools — just three files.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository**
    ```bash
@@ -57,7 +57,7 @@ No frameworks, no libraries, no build tools — just three files.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 poke-battle-stats-lab/
@@ -68,7 +68,7 @@ poke-battle-stats-lab/
 
 ---
 
-## 🌐 API Calls
+## API Calls
 
 Each SCAN triggers up to **3 sequential API calls**:
 
@@ -80,7 +80,7 @@ Each evolution stage then fetches its own sprite with an additional call to `/po
 
 ---
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
